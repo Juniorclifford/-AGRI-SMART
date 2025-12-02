@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    
+}
+.logo{
+    width: 70px;
+    height: 60px;
+    margin-right: 5px;
+    padding: 5px;
+    object-fit: cover;
+    border-radius: 40%;
+    background-color: rgb(162, 214, 162);
+}
+.nav-link:hover {
+    background-color: rgb(238, 247, 238); 
+    border-radius: 6px;         
+    color: black !important;     /* keep text readable */
+}
+.nav-link.active {
+    background-color: rgb(162, 214, 162);   /* steady background color */
+    color: #000 !important;       /* text color */
+    border-radius: 6px;
+}
+body{
+    /* background-color: rgba(37, 230, 37, 0.493); */
+}
+
+

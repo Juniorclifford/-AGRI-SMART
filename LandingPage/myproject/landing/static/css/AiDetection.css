@@ -1,0 +1,25 @@
+/* Remove large margins between cards */
+.ai-card {
+    margin-bottom: 16px !important;
+}
+
+/* Softer shadow like Lovable */
+.ai-card, .card {
+    border-radius: 16px !important;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.07) !important;
+}
+
+/* List group styling */
+.list-group-item {
+    border: none;
+    border-bottom: 1px solid #f1f1f1;
+}
+
+.list-group-item:last-child {
+    border-bottom: none;
+}
+
+/* Button style */
+.btn-success, .btn-primary {
+    border-radius: 10px !important;
+}

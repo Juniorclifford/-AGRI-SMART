@@ -1,0 +1,62 @@
+
+{% extends 'public/base.html' %}
+{% load static %}
+
+{% block extra_css %}
+<link rel="stylesheet" href="{% static 'css/AiDetection.css' %}">
+{% endblock %}
+
+{% block title %}AI detection{% endblock %}
+
+{% block content %}
+
+<div class="container py-4">
+
+    <!-- Page Header -->
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h3 class="fw-bold mb-0">AI Disease Detection</h3>
+        <a href="#" class="btn btn-success px-4">New Scan</a>
+    </div>
+
+    <!-- Upload Card -->
+    <div class="card shadow-sm p-4 border-0 rounded-4 mb-4 ai-card">
+        <h5 class="fw-semibold mb-3">Upload Animal Image</h5>
+
+        <form>
+            <div class="mb-3">
+                <label class="form-label fw-semibold">Choose an Image</label>
+                <input type="file" class="form-control" required>
+            </div>
+
+            <button class="btn btn-primary w-100 py-2">Start Detection</button>
+        </form>
+    </div>
+
+    <!-- Detection Results -->
+    <div class="card shadow-sm p-4 border-0 rounded-4 ai-card">
+        <h5 class="fw-semibold mb-3">Recent Detections</h5>
+
+        <div class="list-group list-group-flush">
+
+            <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="fw-bold mb-1">Cow #A127</h6>
+                    <p class="mb-0 text-muted small">Foot-and-Mouth Disease</p>
+                </div>
+                <span class="badge bg-danger">High Risk</span>
+            </div>
+
+            <div class="list-group-item px-0 py-3 d-flex justify-content-between align-items-center">
+                <div>
+                    <h6 class="fw-bold mb-1">Sheep #B043</h6>
+                    <p class="mb-0 text-muted small">Scrapie</p>
+                </div>
+                <span class="badge bg-warning text-dark">Medium Risk</span>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+{% endblock %}
