@@ -1,0 +1,118 @@
+{% extends 'user/layout.html' %}
+{%load static%}
+
+
+<link rel="stylesheet" href="{% static 'css/dashboard.css' %}">
+
+
+{%block content%}
+
+    <div class="container py-4">
+
+    <!-- Dashboard Header -->
+    <h2 class="text-center mb-4 fw-bold">Dashboard</h2>
+
+    <!-- Stats Cards -->
+    <div class="row g-3 mb-4">
+
+        <!-- Total Scans -->
+        <div class="col-md-4">
+            <div class="dash-card shadow-sm p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <h6 class="text-muted">Total Scans</h6>
+                    <h2 class="fw-bold">4</h2>
+                </div>
+                <i class="bi bi-graph-up-arrow fs-1 text-success"></i>
+            </div>
+        </div>
+
+        <!-- Active Cases -->
+        <div class="col-md-4">
+            <div class="dash-card shadow-sm p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <h6 class="text-muted">Active Cases</h6>
+                    <h2 class="fw-bold">2</h2>
+                </div>
+                <i class="bi bi-exclamation-triangle-fill fs-1 text-warning"></i>
+            </div>
+        </div>
+
+        <!-- Resolved -->
+        <div class="col-md-4">
+            <div class="dash-card shadow-sm p-3 rounded-4 d-flex align-items-center justify-content-between">
+                <div>
+                    <h6 class="text-muted">Resolved</h6>
+                    <h2 class="fw-bold">2</h2>
+                </div>
+                <i class="bi bi-check-circle-fill fs-1 text-success"></i>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Scan History Section -->
+    <div class="card shadow-sm border-0 rounded-4">
+        <div class="card-body">
+
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h4 class="m-0 fw-bold">Scan History</h4>
+                <button class="btn btn-success rounded-3">New Scan</button>
+            </div>
+
+            <!-- Item 1 -->
+            <div class="history-item p-3 rounded-3 mb-3 shadow-sm">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="mb-1 text-muted"><i class="bi bi-calendar-event"></i> 2025-01-15 at 14:30</p>
+                        <h5 class="fw-bold m-0">Cow #A127</h5>
+                        <p class="text-muted mb-0">Foot-and-Mouth Disease</p>
+                    </div>
+
+                    <div class="text-end">
+                        <h6 class="fw-bold mb-1">Confidence: <span class="text-dark">87%</span></h6>
+                        <span class="badge bg-danger">High Risk</span>
+                        <span class="badge bg-secondary">Action Taken</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="history-item p-3 rounded-3 mb-3 shadow-sm">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="mb-1 text-muted"><i class="bi bi-calendar-event"></i> 2025-01-12 at 09:15</p>
+                        <h5 class="fw-bold m-0">Sheep #B043</h5>
+                        <p class="text-muted mb-0">Scrapie</p>
+                    </div>
+
+                    <div class="text-end">
+                        <h6 class="fw-bold mb-1">Confidence: 72%</h6>
+                        <span class="badge bg-warning text-dark">Medium Risk</span>
+                        <span class="badge bg-info text-dark">Monitoring</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="history-item p-3 rounded-3 mb-3 shadow-sm">
+                <div class="d-flex justify-content-between">
+                    <div>
+                        <p class="mb-1 text-muted"><i class="bi bi-calendar-event"></i> 2025-01-08 at 16:45</p>
+                        <h5 class="fw-bold m-0">Pig #C089</h5>
+                        <p class="text-muted mb-0">Swine Flu</p>
+                    </div>
+
+                    <div class="text-end">
+                        <h6 class="fw-bold mb-1">Confidence: 65%</h6>
+                        <span class="badge bg-warning text-dark">Medium Risk</span>
+                        <span class="badge bg-success">Resolved</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+    {%endblock%}

@@ -1,0 +1,20 @@
+{% extends 'user/layout.html' %}
+
+{% block content %}
+<h2>Welcom, {{request.user.username}}</h2>
+<p><strong>Bio:</strong>{{request.user.profile.bio}} </p>
+
+<img src="{{ request.user.profile.profile_picture.url }}"
+     class="rounded-circle border"
+     width="150" height="150">
+<br>
+
+{% if request.user.profile.profile_pic %}
+    <img src="{{request.user.profile.profile_pic.url}}" alt="Profile Picture" width="200">
+{% else %}
+    <p>No profile picture uploaded.</p>
+{% endif %}
+
+<a href="{% url 'edit_profile' %}" class="btn btn-primary mt-3">Edit Profile</a>
+
+{% endblock %}
