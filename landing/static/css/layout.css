@@ -1,0 +1,33 @@
+body {
+            overflow-x: hidden;
+        }
+
+        /* Sidebar */
+        #sidebar {
+            position: fixed;
+            top: 0;
+            right: -250px; /* Hidden by default */
+            width: 250px;
+            height: 100vh;
+            background:rgb(162, 214, 162);
+            color: #fff;
+            transition: 0.3s ease;
+            padding-top: 60px;
+        }
+
+        #sidebar.active {
+            right: 0; 
+        }
+
+        #sidebar a {
+            color: white;
+            padding: 12px 20px;
+            display: block;
+            text-decoration: none;
+        }
+
+        #sidebar a:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+

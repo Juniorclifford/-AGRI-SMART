@@ -12,39 +12,103 @@
 
 {% block content %}
 
-<header>
-        <nav class="navbar navbar-expand-lg" style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(50px); -webkit-backdrop-filter: blur(50px); border-bottom: 1px solid rgba(255, 255, 255, 0.2);">
-        <div class="container">
-            <a class="nav-link text-dark fw-semibold " href="/">
-                <i class='bx bx-left-arrow-alt'></i>
-                <span class="ms-2 fs-4 text-dark">Home</span>
-            </a>
+<section class="bg-success h-50 d-flex align-items-center">
+  <div class="container text-center my-5 ">
 
-            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
+    <h1 class="text-white fw-bold"> About AgriHealth AI</h1>
+    <p class="text-white fs-4 mt-4">Revolutionizing livestock health management through artificial intelligence</p> 
+  </div>
+</section>
 
-    <!-- NAV LINKS -->
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
+<section>
+ <div>
+   <h2 class="text-center mt-5 mb-4 fw-bold">Our Story</h2>
+  <p class="fs-4">AgriHealth AI was born from a simple observation:
+     farmers needed faster, more accessible ways to detect and prevent livestock diseases.
+      Traditional methods often meant waiting for visible symptoms or expensive veterinary visits,
+       by which time the disease could have already spread.
+      </p>
+      <p class="fs-4">Our team of agricultural experts, veterinarians,
+         and AI researchers came together to create a solution. 
+         By training advanced machine learning models on thousands of livestock images,
+          we developed a system that can detect early signs of diseases that might be invisible to the naked eye.
+        </p>
+      <p class="fs-4">Today, AgriHealth AI serves farmers worldwide, helping them maintain healthier herds,
+         reduce losses, and make informed decisions about their livestock's health. 
+         We're proud to be at the intersection of agriculture and technology, making a real difference in farming communities.
+        </p>
+ </div>
+</section>
 
-        <!--protected-->
-        {% if user.is_authenticated %}
-            <!-- Logged-in links -->
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'dashboard' %}">Dashboard</a></li>
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'profile' %}">Profile</a></li>
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'logout' %}">Logout</a></li>
-        {% else %}
-            <!-- Not logged-in links -->
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'login' %}">Login</a></li>
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'register' %}">Register</a></li>
-        {% endif %}
-      </ul>
-    </div>
+<section class="bg-light mt-5 py-5">
+
+<div class="d-flex justifty-content-center align-items-center flex-column">
+    <h2 class="text-center mb-4 fw-bold">What drives us</h2>
+    <p class="text-center fs-4">The principles and values that guide our mission</p>
+
+ <div class="row g-4 mt-5 d-flex  justify-content-center align-items-center">
+ 
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card p-4 border ">
+
+                <div class=" d-flex  justify-content-center align-items-center mb-4" style="background-color:rgba(162, 214, 162,1); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3"><i class='bx bx-target-lock fs-2' ></i></div>
+                </div>
+                <h4 class="fw-bold fs-3">Our Mission</h4>
+                <p class="fs-5">To empower farmers worldwide with accessible AI technology for early livestock disease detection, 
+                  improving animal welfare and farm productivity.</p>
             </div>
-    </nav>
-</header>
+        </div>
 
-<h1>About us</h1>
-<p>This is the about page</p>
+        <!-- Card 2 -->
+        <div class="col-md-4 ">
+            <div class="card p-4 border ">
+                <div class="d-flex  justify-content-center align-items-center mb-4" style="background-color:rgb(162, 214, 162); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3" ><i class='bx bx-bulb fs-3'></i></div>
+                </div>
+                <h4 class="fw-bold fs-3">Innovation</h4>
+                <p class="fs-5">We leverage cutting-edge AI and machine learning to provide accurate,
+                   instant disease detection that's accessible to farmers of all scales.</p>
+            </div>
+        </div>
+
+  </div>
+
+ 
+ 
+
+
+ <div class="row g-4 mt-3 d-flex  justify-content-center align-items-center">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card p-4 border">
+
+                <div class=" d-flex  justify-content-center align-items-center mb-4" style="background-color:rgba(162, 214, 162,1); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3 "style=" font-size:20px color:white;"><i class='bx bx-user-plus fs-3'></i></div>
+                </div>
+                <h3 class="fw-bold fs-3">Community</h3>
+                <p class="fs-5">Building a supportive network of farmers, veterinarians, 
+                  and agricultural experts working together for healthier livestock.</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4 ">
+            <div class="card p-4 border ">
+                <div class="d-flex  justify-content-center align-items-center mb-4" style="background-color:rgb(162, 214, 162); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3" ><i class='bx bx-trending-up fs-3'></i></div>
+                </div>
+                <h4 class="fw-bold fs-3">Impact</h4>
+                <p class="fs-5">Helping farmers reduce losses, improve animal health, 
+                  and increase productivity through early disease detection and prevention.</p>
+            </div>
+        </div>
+  </div>
+
+</div>
+
+
+</section>
 {% endblock %}

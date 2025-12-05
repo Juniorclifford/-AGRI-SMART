@@ -1,0 +1,294 @@
+{% extends "user/layout.html" %}
+{%load static %}
+
+{% block title %}Home{% endblock %}
+
+{%block navbar-extra%}
+    <!-- NAV LINKS -->
+      <ul class="navbar-nav ms-3 d-flex flex-row align-items-center">
+         <li class="nav-item mx-4"><a class="nav-link text-dark fw-semibold fs-5" href="/">Home</a></li>
+         <li class="nav-item mx-4"><a class="nav-link text-dark fw-semibold fs-5" href="#">Scan now</a></li>
+        <li class="nav-item mx-4"><a class="nav-link text-dark fw-semibold fs-5" href="#">History</a></li>
+        <a href="#" class="btn ms-5 px-3 mx-5" style="background:rgba(162, 214, 162, 1);">Try AI Detection</a>
+      </ul>
+{%endblock%}
+
+{%block content%}
+
+<!-- HERO SECTION -->
+<section class="hero-section d-flex align-items-center bg-success">
+  <div class="container text-center text-white">
+     <h2 class=" fw-bold" style="opacity:1; font-size:60px;">
+          Protect Your Herd With AI-Powered Disease Detection
+        </h2>
+
+    <p class="mt-3 lead fw-bold"  style="font-size:25px;">
+      Upload a livestock image and instantly detect possible diseases using AI.
+      Get prevention and treatment advice in seconds.
+    </p>
+
+    <div class="d-flex justify-content-center gap-5 mt-5">
+      <a href="#!" class="btn btn-light btn-lg px-4 py-2 hero-btn">Scan now <i class='bx bx-right-arrow-alt'></i> </a>
+
+      <a href="{%url 'dashboard'%}" class="btn btn-light btn-lg px-4 py-2 hero-btn"> View Dashboard </a>
+    </div>
+  </div>
+</section>
+
+
+<section class="py-3 mt-5">
+  <div class="container my-5">
+
+    <!--card description-->
+    <div class="mb-5">
+        <h1 class="fw-bold text-dark text-center" style="opacity:0.9; font-size:50px;">How it Works</h1>
+        <p class="fw-bold text-center mt-4" style="opacity:0.5; font-size:20px;">Simple three-steps to detect livestock diseases using AI</p>
+    </div>
+    <div class="row g-4">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card card-custom p-4 h-100 border-0" style=" border-radius: 20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
+
+                <div class="mb-3">
+                    <h1 class="fw-bold text-success" style="opacity:0.3; font-size:60px;">01</h1>
+                </div>
+                <h4 class="fw-bold">Upload Image</h4>
+                <p>Take a clear photo of your livestock and upload it to our platform.</p>
+            </div>
+        </div>
+
+        
+
+        <!-- Card 2 -->
+        <div class="col-md-4">
+            <div class="card p-4 h-100 border-0" style="border-radius:20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
+                <div class="mb-3">
+                    <h1 class="fw-bold text-success" style="opacity:0.3; font-size:60px;">02</h1>
+                </div>
+                <h4 class="fw-bold">AI Analysis</h4>
+                <p>Our advanced AI analyzes the image to detect potential diseases.</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4">
+            <div class="card p-4 h-100 border-0" style="border-radius:20px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);">
+                <div class="mb-3">
+                    <h1 class="fw-bold text-success" style="opacity:0.3; font-size:60px;">03</h1>
+                </div>
+                <h4 class="fw-bold">Get Results</h4>
+                <p>Receive detailed results with symptoms, prevention, and treatment advice.</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+</section>
+
+
+
+<section class=" py-5 mt-5 bg-light">
+  <div class="mt-5 text-center ">
+    <h1 class="fw-bold text-dark" style="opacity:0.9; font-size:50px;">Why choose AgriHealth AI</h1>
+    <p class="fw-bold text-center mt-4" style="opacity:0.5; font-size:20px;">Advance technology to keep your livestock healthy</p>
+  </div>
+  <div class="container my-5">
+    <div class="row g-4 mt-5">
+
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card p-4 border-0 d-flex  justify-content-center align-items-center">
+
+                <div class=" d-flex  justify-content-center align-items-center" style="background-color:rgba(162, 214, 162,1); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3 "style=" font-size:20px color:white;"><i class='bx bxs-zap fs-3'></i></div>
+                </div>
+                <h3 class="fs-3">Instant Results</h3>
+                <p>Get disease analysis in under 10 seconds with 90%+ accuracy</p>
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="col-md-4 ">
+            <div class="card p-4 border-0 d-flex  justify-content-center align-items-center">
+                <div class="d-flex  justify-content-center align-items-center" style="background-color:rgb(162, 214, 162); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3" ><i class='bx bx-shield fs-3'></i></div>
+                </div>
+                <h4 class=" fs-3">Prevention Plans</h4>
+                <p>Step-by-step guides to stop disease spread and protect your herd</p>
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="col-md-4 ">
+            <div class="card p-4 border-0 d-flex  justify-content-center align-items-center">
+               <div class="d-flex  justify-content-center align-items-center" style="background-color:rgb(162, 214, 162); height:50px; width:50px; border-radius:50%; padding:30px;">
+                    <div class="text-center p-3"style=" font-size:20px color:;white"><i class='bx bx-upload fs-3'></i></div>
+                </div>
+                <h4 class="fs-3">Easy to Use</h4>
+                <p>Simple drag-and-drop interface designed for farmers, no tech skills needed</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<hr class="my-5 mt-5">
+
+  <!-- Statistics -->
+<div class="container">
+    <div class="row justify-content-center">
+      <div class="col-12 text-center mb-4">
+        <p class="h5 fw-bold text-muted">Trusted by farmers worldwide</p>
+      </div>
+      <div class="col-lg-2 col-md-4 mb-4">
+        <div class="text-center p-2 ">
+          <div class="h2 fw-bold text-success mb-2">1000+</div>
+          <div class="h6 text-muted">Scans Completed</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 mb-4">
+        <div class="text-center p-2">
+          <div class="h2 fw-bold text-danger mb-2">90%+</div>
+          <div class="h6 text-muted">Accuracy Rate</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 mb-4">
+        <div class="text-center p-2">
+          <div class="h2 fw-bold text-success mb-2">50%+</div>
+          <div class="h6 text-muted">Disease Spread Reduction</div>
+        </div>
+      </div>
+        <div class="col-lg-2 col-md-4 mb-4">
+        <div class="text-center p-2 ">
+          <div class="h2 fw-bold text-success mb-2">15</div>
+          <div class="h6 text-muted">Diseases Types</div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4 mb-4">
+        <div class="text-center p-2 ">
+          <div class="h2 fw-bold text-success mb-2">24/7</div>
+          <div class="h6 text-muted">Availability</div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 mt-5">
+  
+<!--What farmers says-->
+<div class="container mt-5">
+
+   <div class="mb-5">
+        <h1 class="fw-bold text-dark text-center" style="opacity:0.9; font-size:50px;">What Farmers Says</h1>
+        <p class="fw-bold text-center m-3" style="opacity:0.5; font-size:20px;">Real Experience From farmers who use AgriHealth AI for their production</p>
+    </div>
+<div class="row g-5">
+<div class="col-md-4">
+            <div class="card-content p-4 h-100 border" style="border-radius:10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+               <div class="fw-bold text-success" style="opacity:0.3; font-size:60px;"><i class='bx bxs-quote-left'></i></div>
+
+                <p class="fst-italic fs-5">"The AI detection is incredibly accurate. It's become an essential tool for my farm."</p>
+                <hr>
+                <div>
+                  <div class="fw-bold text-dark">Dr. James</div>
+                  <div class="text-muted">Dairy Farmer</div>
+                </div>
+            </div>
+        </div>
+
+ <div class="col-md-4">
+            <div class="card-content p-4 h-100 border" style="border-radius:10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+                    <div class="fw-bold text-success" style="opacity:0.3; font-size:60px;"><i class='bx bxs-quote-left'></i></div>
+              
+                <p class="fst-italic fs-5">"Early disease detection has improved my flock's health significantly. Highly recommend!"</p>
+                <hr>
+                <div>
+                  <div class="fw-bold text-dark">John D.</div>
+                  <div class="text-muted">Poultry Farmer</div>
+                </div>
+            </div>
+        </div>
+  
+ <div class="col-md-4">
+            <div class="card-content p-4 h-100 border" style="border-radius:10px; box-shadow: 0 5px 15px rgba(0,0,0,0.2);">
+               <div class="fw-bold text-success" style="opacity:0.3; font-size:60px;"><i class='bx bxs-quote-left'></i></div>
+
+                <p class="fst-italic fs-5">"This platform helped me detect mastitis early in my herd. Saved me thousands in vet bills!"</p>
+                <hr>
+                <div>
+                  <div class="fw-bold text-dark">Sarah Abraham</div>
+                  <div class="text-muted">Cattle rancher</div>
+                </div>
+            </div>
+        </div>       
+</div>
+</div>
+
+<div class=" h-50 mt-5 py-4" style="background:rgba(25, 150, 85, 1);">
+
+<div class="  text-white text-center">
+    <h2 class="fw-bold">Ready to Protect your Livestock?</h2>
+  <p class="fs-4"> Start using AI-powered disease detection today and keep your animals healthy</p>
+</div>
+<div class="text-center m-5">
+  <a href="#" class="btn bg-white fs-5"> Get Started <i class='bx bx-right-arrow-alt'></i></a>
+
+</div>
+
+
+
+    <!-- Footer -->
+       <footer class="bg-success text-white pt-4">
+    <div class="container">
+        <div class="row">
+            <!-- Column 1 -->
+            <div class="col-md-3 mb-2">
+                 <a href="/">
+                   <img src="{% static 'potraits/farm logo.jpg' %}" alt="logo" class="logo" >
+           <span class="ms-3 fs-4 fw-bold text-white ">AgriHealth</span>
+            </a>  
+                <p>Empowering farmers with AI-powered livestock disease detection for healthier animals and better yields</p>
+            </div>
+
+            <!-- Column 2 -->
+            <div class="col-md-3 mb-2">
+                <h4>Quick Links</h4>
+                <ul class="list-unstyled">
+                    <li><a href="{% url 'user_home' %}" class="text-white text-decoration-none">Home</a></li>
+                    <li><a href="{% url 'about' %}" class="text-white text-decoration-none">About</a></li>
+                    <li><a href="{% url 'ai_detection' %}" class="text-white text-decoration-none" >AI-Detection</a></li>
+                    <li><a href="{% url 'diseases' %}" class="text-white text-decoration-none">Disease Library</a></li>
+                    <li><a href="{% url 'contact' %}" class="text-white text-decoration-none ">Contact</a></li>
+                </ul>
+            </div>
+
+              <div class="col-md-3 mb-2">
+                <h4>Resources</h4>
+                <ul class="list-unstyled">
+                    <li><a href="#" class="text-white text-decoration-none">How it works</a></li>
+                    <li><a href="#" class="text-white text-decoration-none" >FAQS</a></li>
+                    <li><a href="#" class="text-white text-decoration-none">Privacy Policy</a></li>
+                    <li><a href="{% url 'contact' %}" class="text-white text-decoration-none ">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Column 3 -->
+            <div class="col-md-3 mb-2">
+                <h4>Contact Info</h4>
+                <p>Email: info@AgriHealth.com</p>
+                <p>Phone: +254 700 000000</p>
+            </div>
+
+        </div>
+
+        <hr class="border-white">
+
+        <div class="text-center pb-3">
+            <p class="mb-0">&copy; {{ year }} AgriHealth. All Rights Reserved.</p>
+        </div>
+    </div>
+</footer>
+{%endblock%}

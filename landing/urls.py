@@ -17,6 +17,7 @@ urlpatterns = [
     path('logout/', views.logout_user, name='logout'),
     
     # After Login
+    path('user_home/', views.user_home, name='user_home'),
     path('dashboard/', views.dashboard, name='dashboard'),
     path('profile/', views.profile, name='profile'),
     path('ai_detection/', views.ai_detection, name='ai_detection'),

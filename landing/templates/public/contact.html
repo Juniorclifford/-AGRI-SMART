@@ -12,61 +12,29 @@
 {% block title %}Contact{% endblock %} 
 
 {% block content %}
-
-<header>
-        <nav class="navbar navbar-expand-lg" style="background: rgba(255, 255, 255, 0.1); backdrop-filter: blur(50px); -webkit-backdrop-filter: blur(50px); border-bottom: 1px solid rgba(255, 255, 255, 0.2);">
-        <div class="container">
-            <a class="nav-link text-dark fw-semibold " href="/">
-                <i class='bx bx-left-arrow-alt'></i>
-                <span class="ms-2 fs-4 text-dark">Home</span>
-            </a>
-
-            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-      <span class="navbar-toggler-icon"></span>
-    </button>
-
-    <!-- NAV LINKS -->
-    <div class="collapse navbar-collapse" id="navbarNav">
-      <ul class="navbar-nav ms-auto">
-
-        <!--protected-->
-        {% if user.is_authenticated %}
-            <!-- Logged-in links -->
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'dashboard' %}">Dashboard</a></li>
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'profile' %}">Profile</a></li>
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'logout' %}">Logout</a></li>
-        {% else %}
-            <!-- Not logged-in links -->
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'login' %}">Login</a></li>
-            <li class="nav-item mx-3"><a class="nav-link text-dark fw-semibold" href="{% url 'register' %}">Register</a></li>
-        {% endif %}
-      </ul>
-    </div>
-            </div>
-    </nav>
-</header>
-
-<div class="mb-5">
-<h1 class="text-fw-bold text-center text-success" style="opacity:0.9; font-size:50px;">Get in touch</h1>
-<p class="text-center mt-3" style="opacity:0.5; font-size:16px;">Have any questions here to help, reach us anytime...</p>
- </div>
-
-<div class="card border-2 p-4 rounded-3" 
-style="border-color: rgb(162, 214, 162);">
-
-  <style>
+ <style>
     .form-control:focus {
         border-color:  rgb(162, 214, 162);
         box-shadow:none;
     }
   </style>
 
-    <div class="title wow fadeInUp" data-wow-delay="0.1s">
-      <div class="title-left">
-        <h5>Contact</h5>
-        <h1>Please Contact Us</h1>
+  <div class="d-flex flex-column justify-content-center align-items-center">
+<h1 class="text-fw-bold text-dark" style="opacity:0.9; font-size:50px;">Get in touch</h1>
+<p class="text-center mt-3 fs-5" style="opacity:0.5;">Have any questions here to help, reach us anytime...</p>
+ </div>
+
+ <div class="container border-0 m-5">
+<div class="row">
+  <!--input form-->
+  <div class="col-md-6">
+<div class="card border-2 p-4 rounded-3" style="border-color: rgb(162, 214, 162);">
+
+  
+      <div class="title-left mb-4 fw-bold">
+        <h4>Send us a message</h4>
       </div>
-    </div>
+
 
   <form class="d-flex flex-column gap-4" method="post">
     {% csrf_token %}
@@ -89,6 +57,42 @@ style="border-color: rgb(162, 214, 162);">
         <button class="btn btn-success ">Send message</button>
     </div>
       </form>
+</div>    
+</div><!--end col-->
+
+
+<!--info-->
+
+   <div class="col-md-6">
+    <div class="d-flex flex-column  gap-3">
+            <div class="card p-2  border border-success" style=" border-radius:5px;">
+              <h4>Email</h4>
+                <p>support@AgriHealth.com</p>
+                <p>info@agrihealth.com</p>
+            </div>
+
+            <div class="card p-2  border border-success" style=" border-radius:5px;">
+              <h4>Phone</h4>
+                <p>+254- 100169100</p>
+                <p>Mon-Fri 24hrs</p>
+            </div>
+
+            <div class="card p-2  border border-success" style=" border-radius:5px;">
+              <h4>Location</h4>
+                <p>Agricutural Tech Hub</p>
+                <p>254 Farm Road</p>
+            </div>
+
+            <div class="card p-2  border border-success bg-light" style=" border-radius:5px;">
+              Location
+            </div>
+
+      </div>
+    </div>
+<!--end info-->
+
+
+</div><!--end row-->
 </div>
 
 {% endblock %}

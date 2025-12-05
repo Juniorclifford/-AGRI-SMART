@@ -55,13 +55,13 @@ def register_user(request):
     if request.method == "POST" and form.is_valid():
         user = form.save()
         login(request, user)
-        return redirect('dashboard')
+        return redirect('user_home')
     return render(request, 'public/register.html', {"form": form})
 
 def login_user(request):
     error = None
     if request.user.is_authenticated: #when user already login, user can able to access dashboard without login again
-        return redirect('dashboard')
+        return redirect('user_home')
     if request.method == "POST":
         username = request.POST.get("username")
         password = request.POST.get("password")
@@ -69,7 +69,7 @@ def login_user(request):
 
         if user is not None:
             login(request, user)
-            return redirect('dashboard')
+            return redirect('user_home')
         else:
             error = "Invalid credentials"
     return render(request, 'public/login.html', {"error": error})
@@ -78,6 +78,10 @@ def login_user(request):
 def logout_user(request):
     logout(request)
     return redirect('home')
+
+@login_required(login_url='login')
+def user_home(request):
+    return render(request, 'user/home.html')
 
 
 # After user login
